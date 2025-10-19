@@ -1,0 +1,58 @@
+import { Professional } from '@/types';
+
+export const professionals: Professional[] = [
+  {
+    id: '1',
+    name: 'João César',
+    category: 'basica',
+    experience: 5,
+    location: 'São Paulo, SP',
+    pricePerHour: 85.00,
+    rating: 4.8,
+  },
+  {
+    id: '2',
+    name: 'Maria Silva',
+    category: 'basica',
+    experience: 8,
+    location: 'Rio de Janeiro, RJ',
+    pricePerHour: 95.00,
+    rating: 4.9,
+  },
+  {
+    id: '3',
+    name: 'Carlos Almeida',
+    category: 'veiculos',
+    experience: 6,
+    location: 'Belo Horizonte, MG',
+    pricePerHour: 90.00,
+    rating: 4.7,
+  },
+  {
+    id: '4',
+    name: 'Ana Paula',
+    category: 'basica',
+    experience: 4,
+    location: 'Brasília, DF',
+    pricePerHour: 80.00,
+    rating: 4.6,
+  },
+  {
+    id: '5',
+    name: 'Roberto Santos',
+    category: 'veiculos',
+    experience: 10,
+    location: 'Salvador, BA',
+    pricePerHour: 100.00,
+    rating: 5.0,
+  },
+  {
+    id: '6',
+    name: 'Juliana Costa',
+    category: 'basica',
+    experience: 3,
+    location: 'Curitiba, PR',
+    pricePerHour: 75.00,
+    rating: 4.5,
+  },
+];
